@@ -1,0 +1,17 @@
+# Dataset
+data_tomat/
+Plant_leave_diseases_dataset_without_augmentation/
+*.zip
+
+# File model
+*.h5
+*.keras
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
