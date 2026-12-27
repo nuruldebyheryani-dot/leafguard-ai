@@ -38,4 +38,4 @@ lalu 30 lapisan terakhir di-fine-tuning (BatchNormalization tetap dibekukan).
 - Keterbatasan: foto dataset berlatar seragam, sehingga akurasi di lapangan bisa lebih rendah.
 
 ## Demo
-(link menyusul)
+(https://leafguard-ai-lhnhrgv68ubqsj87f8ercj.streamlit.app)
