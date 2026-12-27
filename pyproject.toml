@@ -1,0 +1,8 @@
+[project]
+name = "leafguard-ai"
+version = "0.1.0"
+requires-python = ">=3.10,<3.13"
+dependencies = ["tensorflow", "streamlit", "pandas", "numpy", "scikit-learn", "matplotlib", "joblib", "pillow", "ipykernel"]
+
+[tool.pdm]
+distribution = false
