@@ -94,7 +94,10 @@ with periksa:
             else:
                 st.subheader(judul)
                 st.metric("Keyakinan model", f"{prob[utama]:.1%}")
-                st.success(saran) if "healthy" in kelas[utama] else st.error(saran)
+                if "healthy" in kelas[utama]:
+                    st.success(saran)
+                else:
+                    st.error(saran)
             st.write("Tiga kemungkinan teratas")
             for i in prob.argsort()[::-1][:3]:
                 st.progress(float(prob[i]), text=f"{info(kelas[i])[0]}: {prob[i]:.1%}")
